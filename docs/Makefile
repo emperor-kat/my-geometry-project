@@ -7,7 +7,7 @@ BUILDDIR      = build
 .PHONY: html clean
 
 html:
- $(SPHINXBUILD) -b html $(SOURCEDIR) $(BUILDDIR)/html
+ 	$(SPHINXBUILD) -b html $(SOURCEDIR) $(BUILDDIR)/html
 
 clean:
- rm -rf $(BUILDDIR)
+ 	rm -rf $(BUILDDIR)
