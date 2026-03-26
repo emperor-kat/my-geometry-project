@@ -1,19 +1,17 @@
-"""
-Utility functions for geometric calculations.
-"""
+from typing import List
+from .shapes import Shape
 
-def calculate_total_area(shapes):
-    """Calculate the total area of multiple shapes.
-    
-    :param shapes: List of Shape objects.
-    :type shapes: list
-    :returns: Sum of areas of all shapes.
-    :rtype: float
-    
-    :Example:
-    
-    >>> circle = Circle(5)
-    >>> rectangle = Rectangle(4, 6)
-    >>> total = calculate_total_area([circle, rectangle])
+def calculate_total_area(shapes: List[Shape]) -> float:
+    """Calculate total area of shapes.
+
+    Args:
+        shapes (List[Shape]): List of shapes.
+
+    Returns:
+        float: Total area.
+
+    Examples:
+        >>> from geometry.shapes import Circle
+        >>> calculate_total_area([Circle(2)])
     """
     return sum(shape.area() for shape in shapes)
